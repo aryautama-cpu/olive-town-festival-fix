@@ -2,7 +2,7 @@
 
 This patch addresses the Summer 22 Fireworks Display freeze in **STORY OF SEASONS: Pioneers of Olive Town**, Switch US update **1.1.0** (`v589824`). It targets title ID `010082E012A84000` and main NSO build ID `BEBC5ACDDB4E124F84B4F846C5FF8A57` (trailing zero bytes omitted).
 
-The patch was tested on a ROG Phone 6 Pro with a local Peanuts Native 0.2.2.1 build, Direct NSP, and all 18 DLC. A copied Summer 22 autosave loaded, the fireworks played to the end, and the character could move again afterward. The Atmosphère and Eden layouts follow their loaders' conventions and still need an end-to-end test on those platforms.
+I tried the patch on my ROG Phone 6 Pro using Peanuts Native 0.2.2.1, Direct NSP, and all 18 DLC. My copy of the Summer 22 autosave loaded, I watched the whole show, and I could walk back to the farm afterward. I haven't tested it in Atmosphère or Eden yet.
 
 Download the ZIP for your platform from [Releases](../../releases/latest). Fully close the game before adding or removing the patch.
 
@@ -20,9 +20,9 @@ Download the ZIP for your platform from [Releases](../../releases/latest). Fully
 
 ## Peanuts Native
 
-For a build that already includes this fix, like the local 0.2.2.1 test build, launch the game normally. If Peanuts ships the fix in a future build kit or release, use that version's Prepare or rebuild so it can apply the fix.
+The official Peanuts 0.2.2.1 release does not include this fix. I applied it to my Olive Town pack before playing. If Peanuts ships it in a future build kit, prepare the game again with that kit and launch it normally.
 
-If your Peanuts build supports this title and the fix is absent, open the game's **Mods** screen, add `OliveTown-FestivalFix-Peanuts.zip`, enable the mod, and choose **Build with mods**. Direct NSP/XCI mod support is available in 0.2.2.1. This test used a desktop-prepared Direct NSP pack and did not exercise the phone's mod-import screen. [Peanuts Native FAQ](https://peanuts-native.dev/faq)
+If you already have a working Olive Town build in Peanuts, open **Mods**, add `OliveTown-FestivalFix-Peanuts.zip`, enable it, and choose **Build with mods**. Peanuts 0.2.2.1 supports code mods with Direct NSP/XCI. I prepared my pack on PC, so I haven't tried importing this ZIP on the phone yet. [Peanuts Native FAQ](https://peanuts-native.dev/faq)
 
 ## What changes
 
